@@ -17,7 +17,7 @@ if st.button("Check Pannu"):
         if "whatsapp" in text or "telegram" in text:
             score += 30
             reasons.append("WhatsApp / Telegram la contact solranga")
-        if "registration fee" in text or "pay" in text and "fee" in text:
+        if "registration fee" in text or ("pay" in text and "fee" in text):
             score += 30
             reasons.append("Fees / Money kekuranga")
         if "no interview" in text or "no experience" in text:
