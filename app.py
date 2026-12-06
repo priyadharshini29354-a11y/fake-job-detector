@@ -13,6 +13,9 @@ if st.button("Check Pannu"):
         text = job_text.lower()
         score = 0
         reasons = []
+        if "http" in text or "bit.ly" in text or ".com" in text or "click" in text and "link" in text:
+            score +=30
+            reasons.append("Suspicious Linkanupuranga")
 
         if "whatsapp" in text or "telegram" in text:
             score += 30
